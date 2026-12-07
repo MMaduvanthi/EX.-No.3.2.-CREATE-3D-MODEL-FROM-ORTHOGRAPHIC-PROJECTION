@@ -51,7 +51,7 @@ bottom of rectangle.
 
 ## OUTPUT:
 
-<img width="818" height="677" alt="Screenshot 2026-11-29 231406" src="https://github.com/user-attachments/assets/76cfc82d-6c9b-45a1-a604-86d5339f0514" />
+<img width="862" height="718" alt="Screenshot 2026-11-29 231337" src="https://github.com/user-attachments/assets/a318b9f8-4fec-43aa-af6f-886fb35a091a" />
 
 <img width="1013" height="717" alt="Screenshot 2026-11-29 231050" src="https://github.com/user-attachments/assets/75c43318-74c9-4f39-a68b-b157d73dd830" />
 
